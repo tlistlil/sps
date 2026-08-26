@@ -107,17 +107,17 @@ a:visited{color:hsl(30,100%,50%);}
 a.x:link,a.x:visited{color:hsl(90,100%,50%);}
 .rkl{color:hsl(330,100%,53%);}
 .vkl{color:hsl(120,100%,50%);}
-.nrmR,.stdR{color:hsl(  0,100%,50%);}//Rugxa
+.nrmR,.stdR{color:hsl(  0,100%,50%);}/*Rugxa*/
 .nrmO,.stdO{color:hsl( 30,100%,50%);}
-.nrmF,.stdF{color:hsl( 60,100%,50%);}//Flava
-.nrmK,.stdK{color:hsl( 90,100%,50%);}//Kartuzia
-.nrmV,.stdV{color:hsl(120,100%,40%);}//Verda
-.nrmG,.stdG{color:hsl(150,100%,50%);}//Glawka
-.nrmT,.stdT{color:hsl(180,100%,60%);}//Turkisa (cejana sed ne C)
-.nrmC,.stdC{color:hsl(210,100%,70%);}//Cxielblua
-.nrmB,.stdB{color:hsl(240,100%,70%);}//Blua
-.nrmL,.stdL{color:hsl(270,100%,70%);}//vioLa
-.nrmZ,.stdZ{color:hsl(330,100%,60%);}//roZga
+.nrmF,.stdF{color:hsl( 60,100%,50%);}/*Flava*/
+.nrmK,.stdK{color:hsl( 90,100%,50%);}/*Kartuzia*/
+.nrmV,.stdV{color:hsl(120,100%,40%);}/*Verda*/
+.nrmG,.stdG{color:hsl(150,100%,50%);}/*Glawka*/
+.nrmT,.stdT{color:hsl(180,100%,60%);}/*Turkisa (cejana sed ne C)*/
+.nrmC,.stdC{color:hsl(210,100%,70%);}/*Cxielblua*/
+.nrmB,.stdB{color:hsl(240,100%,70%);}/*Blua*/
+.nrmL,.stdL{color:hsl(270,100%,70%);}/*vioLa*/
+.nrmZ,.stdZ{color:hsl(330,100%,60%);}/*roZga*/
 table.rkapo{
 	& thead,& tbody{border-top:none;}
 	& thead,& th{background:hsl(0,60%,20%);}
