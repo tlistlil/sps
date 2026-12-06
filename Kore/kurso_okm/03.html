@@ -21,7 +21,12 @@
 		& td{padding-left:0;}
 		& td:nth-child(2){font:24px 'KoPubWorld Batang Pro',serif;}
 	}
-	.atab td:nth-child(1){font:24px 'KoPubWorld Batang Pro',serif;white-space:nowrap;}
+	.atab{
+		& td:nth-child(1){font:24px 'KoPubWorld Batang Pro',serif;white-space:nowrap;}
+		& td:nth-child(2){min-width: 3em;}
+		& td:nth-child(3){min-width: 4em;}
+		& td:nth-child(4){min-width:10em;}
+	}
 	@media all and (min-width:500px){.atab td:nth-child(3){white-space:nowrap;}}
 	</style>
 </head>
