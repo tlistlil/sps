@@ -10,7 +10,9 @@ details{
 	margin:16px 0;background:hsl(90,25%,10%);
 	border:ridge 3px hsl(270,25%,10%);border-radius:16px;
 	&>summary{background:hsl(90,75%,20%);border-radius:13px;padding:0 1em;}
+	&>summary~*{padding:0 1em;}
 	&>table.tab-okm{border:none!important;}
+	&>p{margin:.5em 0;}
 }
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
 .celo ul{margin:0;}
