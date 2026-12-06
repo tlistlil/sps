@@ -1,6 +1,6 @@
 @charset 'utf-8';
-html[lang='ja'] body,h2,h3{font-family:"IPAex明朝","Gentium Plus","KoPubWorld Batang",serif;}
-h4{font-family:'Calibri',Arial,'IPAexゴシック','KoPubWorld Batang',sans-serif;margin:1em 0 0;}
+html[lang='ja'] body,h2,h3{font-family:"IPAex明朝","Gentium Plus","KoPubWorld Batang Pro",serif;}
+h4{font-family:'Calibri',Arial,'IPAexゴシック','KoPubWorld Batang Pro',sans-serif;margin:1em 0 0;}
 h3+h4{margin:0;}
 details{margin:16px 0;&>table.tab-okm{border:none!important;}}
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
@@ -12,8 +12,8 @@ div.gloss{
 }
 .tab-okm tbody{
 	& td{vertical-align:top;}
-	& td:nth-child(1){font-size:24px;white-space:nowrap;}
-	& td:nth-child(3){white-space:nowrap;}
+	& td:nth-child(1){font-size:24px;}
+	& td:nth-child(-2n+3){white-space:nowrap;}
 }
 .okm{letter-spacing:1px;font-size:24px;}
 div.okm{margin:16px 0;}
@@ -23,5 +23,5 @@ div.okm{margin:16px 0;}
 	font:12px 'Juisee HW',monospace;
 }
 .lv1{border-color:hsl(120,50%,25%);background:hsl(330,70%,25%);color:hsl(330,70%,80%);}
-.lv2{border-color:hsl( 30,50%,35%);background:hsl( 30,10%,10%);color:hsl(30,70%,80%);}
+.lv2{border-color:hsl( 30,50%,35%);background:hsl( 30,10%,10%);color:hsl( 30,70%,80%);}
 .lv3{border-color:hsl(240,60%,45%);background:hsl(240,50%,10%);color:hsl(240,50%,85%);}
