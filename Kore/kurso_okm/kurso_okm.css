@@ -1,9 +1,19 @@
 @charset 'utf-8';
-html[lang='ja'] body,h2,h3{font-family:"IPAex明朝","Gentium Plus","KoPubWorld Batang Pro",serif;}
-h4{font-family:'Calibri',Arial,'IPAexゴシック','KoPubWorld Batang Pro',sans-serif;margin:1em 0 0;}
+html[lang='ja'] body,h2,h3{font-family:'Gentium Plus','IPAex明朝','KoPubWorld Batang Pro',serif;}
+h2{font-size:24px;font-weight:700;}
+h3{font-size:24px;font-weight:400;}
+h4{font:24px 'Calibri',Arial,'IPAexゴシック','KoPubWorld Batang Pro',sans-serif;
+	text-decoration:underline;text-underline-offset:.5em;
+	margin:1em 0 0;}
 h3+h4{margin:0;}
-details{margin:16px 0;&>table.tab-okm{border:none!important;}}
+details{
+	margin:16px 0;background:hsl(90,25%,10%);
+	border:ridge 3px hsl(270,25%,10%);border-radius:16px;
+	&>summary{background:hsl(90,75%,20%);border-radius:13px;padding:0 1em;}
+	&>table.tab-okm{border:none!important;}
+}
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
+.celo ul{margin:0;}
 .kodicilo{margin:1em 1em 1em 2em;border:solid 5px hsl(330,50%,35%);border-radius:10px;background:hsl(0,25%,15%);padding:1em;}
 div.gloss{
 	margin:2em 0;
