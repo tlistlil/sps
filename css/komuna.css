@@ -18,6 +18,7 @@ h2,h3{border-bottom:ridge 5px hsl(0,0%,85%);}
 /*篇目*/
 .toc{margin-bottom:2em;& ol{list-style:none;}}
 /*清單*/
+ul,ol{padding:0 0 0 1.5em;}
 li>p{margin:0;}
 div.gloss{
 	& ol{list-style:none!important;}
