@@ -42,6 +42,7 @@ table{border-collapse:collapse;
 	&.remburo td{padding:0 16px;}
 	&.senlima{border:none;}
 	&.tdCntr{& th,& td{text-align:center;}}
+	&.tdTop{& th,& td{vertical-align:top;}}
 }
 tr.ns{border-top:solid 1px var(--griz);}
 table[frame='none']{border:none;}
