@@ -17,13 +17,12 @@
 	.var3 tr:nth-child(2n+2)>td:nth-child(n+3),
 	.var4 tr:nth-child(2n+2)>td:nth-child(n+3):nth-child(-n+4),
 	.var5 td{font-size:24px;padding:0 16px;}
-	.qtab{border:none!important;
+	.qtab tbody{border:none!important;
+		& td{padding-left:0;}
 		& td:nth-child(2){font:24px 'KoPubWorld Batang Pro',serif;}
 	}
-	.atab tbody{
- 		& td:nth-child(1){font:24px 'KoPubWorld Batang Pro',serif;}
-		& td:nth-child(-2n+3){white-space:nowrap;}
-	}
+	.atab td:nth-child(1){font:24px 'KoPubWorld Batang Pro',serif;white-space:nowrap;}
+	@media all and (min-width:500px){.atab td:nth-child(3){white-space:nowrap;}}
 	</style>
 </head>
 <body>
@@ -341,11 +340,15 @@
 <span class='lv2'>理解する</span>
 <p>　ハングルでは、語を音節ブロックに分けて表記します。通常、母音の前にある子音は、母音の屬する音節ブロックの初聲として書かれます。子音で終はる語幹に母音で始まる助詞などの接尾辭が付くときにもこの原則を守ると、語幹末の子音は終聲から次の音節ブロックの初聲に移動します。
 </p>
-<p>ᄇᆞᄅᆞᆷ pò.lòm 「風」<br>↓<br>ᄇᆞᄅᆞ미〮 pò.lò.mí 「風が」
+<p><span class='okm'>ᄇᆞᄅᆞᆷ</span> pò.lòm 「風」<br>
+　↓<br>
+<span class='okm'>ᄇᆞᄅᆞ미〮</span> pò.lò.mí 「風が」
 </p>
 <p>　接尾辭の付け方には別の考へ方もあります。語幹と接尾辭をそれぞれ別々にハングルで表してからくっつけるとかうなります。
 </p>
-<p>ᄇᆞᄅᆞᆷ pò.lòm「風」 + 이〮 í 「が」<br>↓<br>ᄇᆞᄅᆞᆷ이〮 pò.lòm.í 「風が」
+<p><span class='okm'>ᄇᆞᄅᆞᆷ</span> pò.lòm「風」 + <span class='okm'>이〮</span> í 「が」<br>
+　↓<br>
+<span class='okm'>ᄇᆞᄅᆞᆷ이〮</span> pò.lòm.í 「風が」
 </p>
 <p>　ᄇᆞᄅᆞ미〮 と ᄇᆞᄅᆞᆷ이〮 は音節ブロックの分け方が違ふだけで、同じ語の同じ音を表してゐます。前者の接尾辭も含めた語全體の發音をそのまま書き表す方法を<strong>表音主義</strong>、語幹と接尾辭などの形態素に分解して考へる方法を<strong>形態主義</strong>と呼びます。
 </p>
@@ -628,45 +631,44 @@
 <p>　H には連續を嫌ふ性質があり、次の二つの規則により連續を減らします。
 </p>
 <ul>
-	<li><strong>語末平聲化</strong>：文の途中の語末が -HH になってゐるときに、-HL に變調することがあります。</li>
+	<li><p><strong>語末平聲化</strong>：文の途中の語末が -HH になってゐるときに、-HL に變調することがあります。</p>
+		<table class='rkapo nowrap tdTop'><thead><tr>
+			<th>音韻表示</th>
+			<th>規則適用前</th>
+			<th></th>
+			<th>適用後</th>
+		</tr></thead><tbody><tr>
+			<td>/ˈ가지/ 枝</td>
+			<td>가〮지〮 HH</td>
+			<td>→</td>
+			<td>가〮지 HL（變調）または<br>가〮지〮 HH（不變調）</td>
+		</tr><tr>
+			<td>/나ˈ랗/ LH 國 + /ˈ이/ が</td>
+			<td>나라〮히〮 LHH</td>
+			<td>→</td>
+			<td>나라〮히 LHL（變調）または<br>나라〮히〮 LHH（不變調）</td>
+		</tr></tbody></table>
+	</li>
+	<li><p><strong>去聲不連三</strong>： H が3つ連續してゐるとき、眞中を L に變へます（つまり HHH → HLH）。この規則は後ろから適用します。例へば語末が -HHHH となってゐれば -HHLH に、-HHHHH なら -HLHLH になります。</p>
+		<table class='rkapo nowrap'><thead><tr>
+			<th>音韻表示</th>
+			<th>規則適用前</th>
+			<th></th>
+			<th>適用後</th>
+		</tr></thead><tbody><tr>
+			<td>/ˈ므지게/ 虹</td>
+			<td>（므〮지〮게〮 HHH）</td>
+			<td>→</td>
+			<td>므〮지게〮 HLH</td>
+		</tr><tr>
+			<td>/말ˈːᄊᆞᆷ/ 言葉 + /ˈ이/ が</td>
+			<td>（말〯ᄊᆞ〮미〮 LHHH）</td>
+			<td>→</td>
+			<td>말〯ᄊᆞ미〮 LHLH</td>
+		</tr></tbody></table>
+		<p>（2.2 節で出て來た 사〯ᄅᆞᄆᆞᆫ〮、겨〯지블〮、번〮게는〮 の變調はこの去聲不連三によるものです。）</p>
+	</li>
 </ul>
-<table class='rkapo nowrap tdTop'><thead><tr>
-	<th>音韻表示</th>
-	<th>規則適用前</th>
-	<th></th>
-	<th>適用後</th>
-</tr></thead><tbody><tr>
-	<td>/ˈ가지/ 枝</td>
-	<td>가〮지〮 HH</td>
-	<td>→</td>
-	<td>가〮지 HL（變調）または<br>가〮지〮 HH（不變調）</td>
-</tr><tr>
-	<td>/나ˈ랗/ LH 國 + /ˈ이/ が</td>
-	<td>나라〮히〮 LHH</td>
-	<td>→</td>
-	<td>나라〮히 LHL（變調）または<br>나라〮히〮 LHH（不變調）</td>
-</tr></tbody></table>
-<ul>
-	<li><strong>去聲不連三</strong>： H が3つ連續してゐるとき、眞中を L に變へます（つまり HHH → HLH）。この規則は後ろから適用します。例へば語末が -HHHH となってゐれば -HHLH に、-HHHHH なら -HLHLH になります。</li>
-</ul>
-<table class='rkapo nowrap'><thead><tr>
-	<th>音韻表示</th>
-	<th>規則適用前</th>
-	<th></th>
-	<th>適用後</th>
-</tr></thead><tbody><tr>
-	<td>/ˈ므지게/ 虹</td>
-	<td>（므〮지〮게〮 HHH）</td>
-	<td>→</td>
-	<td>므〮지게〮 HLH</td>
-</tr><tr>
-	<td>/말ˈːᄊᆞᆷ/ 言葉 + /ˈ이/ が</td>
-	<td>（말〯ᄊᆞ〮미〮 LHHH）</td>
-	<td>→</td>
-	<td>말〯ᄊᆞ미〮 LHLH</td>
-</tr></tbody></table>
-<p>（2.2 節で出て來た 사〯ᄅᆞᄆᆞᆫ〮、겨〯지블〮、번〮게는〮 の變調はこの去聲不連三によるものです。）
-</p>
 <p>【補足】</p>
 <ul>
 	<li>前節で示した代名詞の聲調は、語幹が特定の位置に昇り核候補を持つといふ枠組では説明できず、不規則です。</li>
