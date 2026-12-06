@@ -10,6 +10,8 @@
 	<link rel='stylesheet' href='../../css/komuna.css'>
 	<link rel='stylesheet' href='kurso_okm.css'>
 	<style>
+	#C td:nth-child(5){padding-right:2px;}
+	#C td:nth-child(6){padding-left: 2px;}
 	#V tr:nth-child(1){background:hsl(0,100%,25%);}
 	#V tr:nth-child(2){background:hsl(240,100%,15%);}
 	#bloko thead{& th,& td{white-space:nowrap;}}
@@ -34,8 +36,8 @@
 				<li><a class='tocLego' href='#s2-2'>2.2. 字母と音節ブロック</a>
 					<ol>
 					<li><a class='tocLego' href='#s2-2-1'>2.2.1. 子音</a></li>
-					<li><a class='tocLego' href='#s2-2-2'>2.2.2 </span>2.2.2. 母音</a></li>
-					<li><a class='tocLego' href='#s2-2-3'>2.2.3 </span>2.2.3. 音節ブロック</a></li>
+					<li><a class='tocLego' href='#s2-2-2'>2.2.2. 母音</a></li>
+					<li><a class='tocLego' href='#s2-2-3'>2.2.3. 音節ブロック</a></li>
 					</ol>
 				</li>
 				<li><a class='tocLego' href='#s2-3'>2.3. 傍點と聲調</a></li>
@@ -97,7 +99,7 @@
 	<td>눈 (nwun)</td>
 	<td>ㄴ (n) ＋ ㅜ (wu) ＋ ㄴ (n)</td>
 </tr></tbody></table>
-<p>（ローマ字轉寫は <a href='https://ja.wikipedia.org/wiki/朝鮮語のイェール式ローマ字表記法' target='_blank' class='x' rel='noopener'>イェール式</a> です。この教材ではローマ字轉寫にイェール式を使用し、必要に應じて [&nbsp;] 內に國際音聲記號による再構音の一例を併記します。他のローマ字方式との對應は<a href='latinigo.html'>付録</a>を參照してください。）
+<p>（ローマ字轉寫は <a href='https://ja.wikipedia.org/wiki/朝鮮語のイェール式ローマ字表記法' target='_blank' class='x' rel='noopener'>イェール式</a> です。この教材ではローマ字轉寫にイェール式を使用し、必要に應じて [&nbsp;] 内に國際音聲記號による再構音の一例を併記します。他のローマ字方式との對應は<a href='latinigo.html'>付録</a>を參照してください。）
 </p>
 <p>　それぞれの音節ブロックは、原則として一つの音節に對應します。
 </p>
@@ -117,13 +119,12 @@
 <h4 id='s2-2-1'>2.2.1. 子音</h4>
 <p>　子音の基本字母は次の通りです<a href='#noto01' id='txt1'>（注1）</a>。
 </p>
-<table class='rkapo remburo nowrap'><thead><tr>
+<table id='C' class='rkapo remburo nowrap'><thead><tr>
 	<th></td>
 	<th>牙音</th>
 	<th>舌音</th>
 	<th>唇音</th>
-	<th>齒音</th>
-	<th></th>
+	<th colspan=2>齒音</th>
 	<th>喉音</th>
 </tr></thead><tbody><tr>
 	<th>鼻音</th>
@@ -183,7 +184,7 @@
 	<li>ㄹ は初聲 [ɾ]、終聲 [l] です（Lee and Ramsey 2011:152）。但し終聲 ㄹ の音節に初聲 ㄹ の音節が續くときは [lɾ] ではなく [ll] になります。</li>
 	<li>ㅇ が二箇所に出てきてゐますが、基本的にほとんどの場合は ∅（子音なし）と思ってください。G [ɣ] を表すのは特定の條件下に限られてゐます。出て來る箇所で改めて説明します。</li>
 </ul>
-<p>　音節內で子音が連續する場合は、初聲もしくは終聲それぞれの位置で字母を横に竝べて書きます。
+<p>　音節内で子音が連續する場合は、初聲もしくは終聲それぞれの位置で字母を横に竝べて書きます。
 </p>
 <table class='remburo nowrap'>
 	<caption>主な複子音（子音合成字母）</caption>
@@ -280,15 +281,15 @@
 </tr></thead><tbody><tr>
 	<td>가, 간</td>
 	<td>初聲を左、中聲を右に</td>
-	<td>ㅏㅑㅓㅕㅣおよびこれらを組合せた複母音</td>
-</tr><tr>
+	<td>ㅏㅑㅓㅕㅣおよびこれらを組み合はせた複母音</td>
+</tr><tr class='ns'>
 	<td>고, 곤</td>
 	<td>初聲を上、中聲を下に</td>
 	<td>ㅗㅛㅜㅠㆍㅡ</td>
-</tr><tr>
+</tr><tr class='ns'>
 	<td>과, 관</td>
 	<td>初聲を左上、中聲をその周りに</td>
-	<td>上の二種を組合せた複母音</td>
+	<td>上の二種を組み合はせた複母音</td>
 </tr></tbody></table>
 <p>　複數の音節からなる單語の途中に子音連續や母音連續がある場合、音節ブロックをどこで區切るかが自明でなく、文獻の中でも搖れが見られることがあります（Lee and Ramsey 2011:124）。この樣な場合に轉寫では . によって原文の綴り通りに音節ブロックの境界を明示します。
 </p>
@@ -305,9 +306,9 @@
 </p>
 <table class='remburo nowrap'><tbody><tr>
 	<th>表記</th>
-	<th>傍點なし</th>
-	<th>傍點1つ（〮）</th>
-	<th>傍點2つ（〯）</th>
+	<td>傍點なし</td>
+	<td>傍點1つ（〮）</td>
+	<td>傍點2つ（〯）</td>
 </tr><tr>
 	<th>名稱</th>
 	<td>平聲</td>
@@ -603,7 +604,7 @@
 		</ol>
 	</li>
 </ol></div>
-<p>　この歌は「基礎がしっかりした國は內憂外患によって搖らがずに文化が繁榮する。由緒のある國は內憂外患の中でも血統が杜絶えずに發展し續ける」といふことを表してゐます（한프로 2006）。ちなみに韓國の一萬ウォン札（5次シリーズ、2007年～）の背景にこの歌が刷られてゐます。
+<p>　この歌は「基礎がしっかりした國は内憂外患によって搖らがずに文化が繁榮する。由緒のある國は内憂外患の中でも血統が杜絶えずに發展し續ける」といふことを表してゐます（한프로 2006）。ちなみに韓國の一萬ウォン札（5次シリーズ、2007年～）の背景にこの歌が刷られてゐます。
 </p>
 
 <h2 id='s4'>4. 讀解課題：ハングルから轉寫へ</h2>
@@ -869,34 +870,6 @@
 <p>　解答を確認したら、一度ゆっくりと音讀してください。
 </p>
 
-<h2 id='注'>注</h2>
-<p><a href='#txt1' id='noto1'>注1</a>：轉寫は Martin (1992) 8-11, 43-60頁によります。再構音は Lee and Ramsey (2011) 116-119, 121-122, 128-156頁をもとに編者が國際音聲記號に正規化しました（同書は國際音聲記號に從ってゐません）。同書は15世紀當時の濃音の音價について正面から檢證してゐませんが、ㆅ 以外は綴りの用ゐられ方から喉頭緊張を伴ふ現代語と同樣の音であったとする分析があります（福井1993:134）。ㆅ については福井も複數の可能性を舉げるに留まり、結論は出してゐません。
-</p>
-<p><a href='#txt2' id='noto2'>注2</a>：但しイェール式の轉寫處理の細目（音節境界の表示、傍點の表し方など）には若干の自由度があり、その選擇によっては原文表記における情報が完全には保持されない場合もあります。この教材では原文の情報が落ちない樣に方式を選擇してゐます。
-</p>
-<p><a href='#txt3' id='noto3'>注3</a>：轉寫は Martin (1992) 8, 11-12, 42-43頁によります。再構音は Lee and Ramsey (2011) 120-121, 156-161頁をもとに編者が國際音聲記號に正規化しました。
-</p>
-<p><a href='#txt4' id='noto4'>注4</a>：近代に入ってから西洋の文字に倣って字母を横に羅列する方式（<a href='https://ja.wikipedia.org/wiki/プロスギ' target='_blank' class='x' rel='noopener'>プロスギ</a>）が提唱されたことがあります。
-</p>
-<p><a href='#txt5' id='noto5'>注5</a>：中期朝鮮語の「聲調」は漢語の聲調とかなり樣相を異にしてをり、むしろ日琉語族の一部に近いシステム（乙種アクセントの昇り核型）を持ってゐるため、聲調ではなく高低アクセントと呼ぶ方が正確とする立場があります（早田 1999）。他方で聲調と高低アクセントの違ひは通言語的に定義することが不可能であり、各言語における所謂高低アクセントは聲調の下位類型であるとする立場もあります（Hyman 2009）。この教材では韓國の學界で聲調と呼ばれてゐることも考慮し、聲調の語を用ゐることにします。肝腎なのはどう呼ぶかよりもその仕組みを理解することであり、第3課以降で段階的に學習していきます。
-</p>
-<p><a href='#txt6' id='noto6'>注6</a>：この樣にややこしいことになった經緯はやはりややこしいのですが、まづ ng [ŋ] といふ子音は中期朝鮮語では本來語頭に立つことができませんでした。漢語には（北方語では概ね宋代ごろまで）初聲 [ŋ] があり、この [ŋ] を持つ語は朝鮮語（傳來漢字音）に初聲 ∅ として借用されました。『訓民正音』の制定者は朝鮮の漢字音を傳統的な漢語音韻學に沿った「正しい」ものに直すといふ改革も意圖してをり、その一環として本來初聲 [ŋ] を持つ漢字の讀みを初聲 ng で書く規範を定めました（東國正韻式漢字音）。ng を表す字母としては ㅇ (∅) に畫を加へた ㆁ が用意されました。しかし、①初聲で ∅ と ng を書き分けるのは個々の漢字についての知識を要求する高コストな規範であったことに加へ、② ∅ は初聲に、ng は終聲に現れることが元々多く擬似的な相補分布に近かった、③活字ならともかく毛筆で ㅇ を書くと起筆が必要なのでしばしば ㆁ と見分けが付かなくなる、といった要因が重なって ㅇ と ㆁ は混同されていき、17世紀に入るまでに全く辯別を失ひました。以後加畫の有無はどちらでもよく、初聲なら ∅、終聲なら ng、といふ二つの字母が一つに合流した樣な運用が定着して現在に至ってゐます。
-</p>
-<p><a href='#txt7' id='noto7'>注7</a>：ソウル大學校奎章閣所藏の萬暦本の影印が <a href='https://commons.wikimedia.org/wiki/Category:Yongbieocheonga' class='x'>Wikimedia Commons</a> で全卷公開されてゐますので、これを底本に使用します。第2章は卷第一、第30章は卷第五、第68章は卷第八です。
-</p>
-
-<h2 id='參照文獻'>參照文獻</h2>
-<ul>
-	<li>Lee, Ki-Moon and Ramsey, S. Robert. (2011) <i>A History of Korean Language</i>. Cambridge University Press.</li>
-	<li>Hyman, Larry M. (2009) <a href='https://linguistics.berkeley.edu/~hyman/papers/2009-hyman-pitchaccent.pdf' class='x'>How (not) to do phonological typology: the case of pitch-accent</a>. <i>Language Sciences</i> (31), pp. 213–238.</li>
-	<li>한프로 (2006) <a href='https://m.blog.naver.com/wvpig123/10009967293' class='x'>용비어천가 해석</a>.</li>
-	<li>福井玲（2000）「16世紀朝鮮語傍點資料についての基礎的研究」東京大學文學部朝鮮文化研究室『朝鮮文化研究』(7)、167-188頁</li>
-	<li>趙義成（1999-）<a href='https://www.tufs.ac.jp/ts/personal/choes/korean/middle/Jaccent.html' class='x'>「アクセント」</a>（『中期朝鮮語の話』）（<a href='https://web.archive.org/web/20250119095403/https://www.tufs.ac.jp/ts/personal/choes/korean/middle/Jaccent.html' class='x'>Internet Archive</a>）</li>
-	<li>早田輝洋（1999）「中期朝鮮語」（『音調のタイポロジー』大修館書店、第2章7節3、142-158頁）</li>
-	<li>福井玲（1994）<a href='https://dl.ndl.go.jp/pid/2290345/1/59' class='x'>「中期朝鮮語の複子音と濃音について」</a>東京大學教養學部外國語科編『外國語科研究紀要』41(5), 113-139頁</li>
-	<li>Martin, Samuel E. (1992) <i>A Reference Grammar of Korean</i>. Charles E. Tuttle Company, Inc.</li>
-</ul>
-
 </main>
 <a class='allasupro' href='#'>
 	<img src='../../css/chevron-up.svg'>
@@ -908,6 +881,32 @@
 		<a href='./'>目次</a>&#x3000;
 		<a href='02.html'>次の課へ</a>
 	</nav>
+	<h2 id='注'>注</h2>
+	<p><a href='#txt1' id='noto1'>注1</a>：轉寫は Martin (1992) 8-11, 43-60頁によります。再構音は Lee and Ramsey (2011) 116-119, 121-122, 128-156頁をもとに編者が國際音聲記號に正規化しました（同書は國際音聲記號に從ってゐません）。同書は15世紀當時の濃音の音價について正面から檢證してゐませんが、ㆅ 以外は綴りの用ゐられ方から喉頭緊張を伴ふ現代語と同樣の音であったとする分析があります（福井1993:134）。ㆅ については福井も複數の可能性を舉げるに留まり、結論は出してゐません。
+	</p>
+	<p><a href='#txt2' id='noto2'>注2</a>：但しイェール式の轉寫處理の細目（音節境界の表示、傍點の表し方など）には若干の自由度があり、その選擇によっては原文表記における情報が完全には保持されない場合もあります。この教材では原文の情報が落ちない樣に方式を選擇してゐます。
+	</p>
+	<p><a href='#txt3' id='noto3'>注3</a>：轉寫は Martin (1992) 8, 11-12, 42-43頁によります。再構音は Lee and Ramsey (2011) 120-121, 156-161頁をもとに編者が國際音聲記號に正規化しました。
+	</p>
+	<p><a href='#txt4' id='noto4'>注4</a>：近代に入ってから西洋の文字に倣って字母を横に羅列する方式（<a href='https://ja.wikipedia.org/wiki/プロスギ' target='_blank' class='x' rel='noopener'>プロスギ</a>）が提唱されたことがあります。
+	</p>
+	<p><a href='#txt5' id='noto5'>注5</a>：中期朝鮮語の「聲調」は漢語の聲調とかなり樣相を異にしてをり、むしろ日琉語族の一部に近いシステム（乙種アクセントの昇り核型）を持ってゐるため、聲調ではなく高低アクセントと呼ぶ方が正確とする立場があります（早田 1999）。他方で聲調と高低アクセントの違ひは通言語的に定義することが不可能であり、各言語における所謂高低アクセントは聲調の下位類型であるとする立場もあります（Hyman 2009）。この教材では韓國の學界で聲調と呼ばれてゐることも考慮し、聲調の語を用ゐることにします。肝腎なのはどう呼ぶかよりもその仕組みを理解することであり、第3課以降で段階的に學習していきます。
+	</p>
+	<p><a href='#txt6' id='noto6'>注6</a>：この樣にややこしいことになった經緯はやはりややこしいのですが、まづ ng [ŋ] といふ子音は中期朝鮮語では本來語頭に立つことができませんでした。漢語には（北方語では概ね宋代ごろまで）初聲 [ŋ] があり、この [ŋ] を持つ語は朝鮮語（傳來漢字音）に初聲 ∅ として借用されました。『訓民正音』の制定者は朝鮮の漢字音を傳統的な漢語音韻學に沿った「正しい」ものに直すといふ改革も意圖してをり、その一環として本來初聲 [ŋ] を持つ漢字の讀みを初聲 ng で書く規範を定めました（東國正韻式漢字音）。ng を表す字母としては ㅇ (∅) に畫を加へた ㆁ が用意されました。しかし、①初聲で ∅ と ng を書き分けるのは個々の漢字についての知識を要求する高コストな規範であったことに加へ、② ∅ は初聲に、ng は終聲に現れることが元々多く擬似的な相補分布に近かった、③活字ならともかく毛筆で ㅇ を書くと起筆が必要なのでしばしば ㆁ と見分けが付かなくなる、といった要因が重なって ㅇ と ㆁ は混同されていき、17世紀に入るまでに全く辯別を失ひました。以後加畫の有無はどちらでもよく、初聲なら ∅、終聲なら ng、といふ二つの字母が一つに合流した樣な運用が定着して現在に至ってゐます。
+	</p>
+	<p><a href='#txt7' id='noto7'>注7</a>：ソウル大學校奎章閣所藏の萬暦本の影印が <a href='https://commons.wikimedia.org/wiki/Category:Yongbieocheonga' class='x'>Wikimedia Commons</a> で全卷公開されてゐますので、これを底本に使用します。第2章は卷第一、第30章は卷第五、第68章は卷第八です。
+	</p>
+	<h2 id='參照文獻'>參照文獻</h2>
+	<ul>
+		<li>Lee, Ki-Moon and Ramsey, S. Robert. (2011) <i>A History of Korean Language</i>. Cambridge University Press.</li>
+		<li>Hyman, Larry M. (2009) <a href='https://linguistics.berkeley.edu/~hyman/papers/2009-hyman-pitchaccent.pdf' class='x'>How (not) to do phonological typology: the case of pitch-accent</a>. <i>Language Sciences</i> (31), pp. 213–238.</li>
+		<li>한프로 (2006) <a href='https://m.blog.naver.com/wvpig123/10009967293' class='x'>용비어천가 해석</a>.</li>
+		<li>福井玲（2000）「16世紀朝鮮語傍點資料についての基礎的研究」東京大學文學部朝鮮文化研究室『朝鮮文化研究』(7)、167-188頁</li>
+		<li>趙義成（1999-）<a href='https://www.tufs.ac.jp/ts/personal/choes/korean/middle/Jaccent.html' class='x'>「アクセント」</a>（『中期朝鮮語の話』）（<a href='https://web.archive.org/web/20250119095403/https://www.tufs.ac.jp/ts/personal/choes/korean/middle/Jaccent.html' class='x'>Internet Archive</a>）</li>
+		<li>早田輝洋（1999）「中期朝鮮語」（『音調のタイポロジー』大修館書店、第2章7節3、142-158頁）</li>
+		<li>福井玲（1994）<a href='https://dl.ndl.go.jp/pid/2290345/1/59' class='x'>「中期朝鮮語の複子音と濃音について」</a>東京大學教養學部外國語科編『外國語科研究紀要』41(5), 113-139頁</li>
+		<li>Martin, Samuel E. (1992) <i>A Reference Grammar of Korean</i>. Charles E. Tuttle Company, Inc.</li>
+	</ul>
 </footer>
 <div class='margxeno'></div>
 </body>
