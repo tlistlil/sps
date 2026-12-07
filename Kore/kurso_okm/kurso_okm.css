@@ -11,7 +11,7 @@ details{
 	border:ridge 3px hsl(270,25%,10%);border-radius:16px;
 	&>summary{background:hsl(90,75%,20%);border-radius:13px;padding:0 1em;}
 	&>summary~*{padding:0 1em;}
-	&>table.tab-okm{border:none!important;}
+	&>table.tab-okm{&,&>tbody{border:none!important;}}
 	&>p{margin:.5em 0;}
 }
 .skatolo ul{margin:0;padding:0 0 0 1.5em;}
