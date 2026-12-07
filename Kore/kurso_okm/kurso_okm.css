@@ -14,6 +14,7 @@ details{
 	&>table.tab-okm{border:none!important;}
 	&>p{margin:.5em 0;}
 }
+.skatolo ul{margin:0;padding:0 0 0 1.5em;}
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
 .celo ul{margin:0;}
 .kodicilo{margin:1em 1em 1em 2em;border:solid 5px hsl(330,50%,35%);border-radius:10px;background:hsl(0,25%,15%);padding:1em;}
@@ -24,9 +25,12 @@ div.gloss{
 }
 .tab-okm tbody{
 	& td{vertical-align:top;}
-	& td:nth-child(1){font-size:24px;}
-	& td:nth-child(-2n+3){white-space:nowrap;}
+	& td:nth-child(1){font-size:24px;white-space:nowrap;}
+	& td:nth-child(2){min-width:3em;}
+	& td:nth-child(3){min-width:4em;}
+	& td:nth-child(4){min-width:10em;}
 }
+@media all and (min-width:500px){.tab-okm tbody td:nth-child(3){white-space:nowrap;}}
 .okm{letter-spacing:1px;font-size:24px;}
 div.okm{margin:16px 0;}
 .lv1,.lv2,.lv3{
