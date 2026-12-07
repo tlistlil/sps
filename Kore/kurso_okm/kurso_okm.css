@@ -14,7 +14,7 @@ details{
 	&>table.tab-okm{&,&>tbody{border:none!important;}}
 	&>p{margin:.5em 0;}
 }
-.skatolo ul{margin:0;padding:0 0 0 1.5em;}
+.skatolo{&>ol,&>ul{margin:0;padding:0 0 0 1.5em;}}
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
 .celo ul{margin:0;}
 .kodicilo{margin:1em 1em 1em 2em;border:solid 5px hsl(330,50%,35%);border-radius:10px;background:hsl(0,25%,15%);padding:1em;}
