@@ -17,7 +17,10 @@ details{
 .skatolo{&>ol,&>ul{margin:0;padding:0 0 0 1.5em;}}
 .celo{border:solid 5px hsl(0,100%,35%);border-radius:10px;background:hsl(240,100%,15%);padding:1em;}
 .celo ul{margin:0;}
-.kodicilo{margin:1em 1em 1em 2em;border:solid 5px hsl(330,50%,35%);border-radius:10px;background:hsl(0,25%,15%);padding:1em;}
+.kodicilo{margin:1em 1em 1em 2em;border:solid 5px hsl(330,50%,35%);border-radius:10px;background:hsl(0,25%,15%);padding:1em;
+	&>p{margin:0;}
+	&>p:nth-child(n+2){margin-top:.75em;}
+}
 div.gloss{
 	margin:2em 0;
 	&>ol>li,&>ol>li>p{font-weight:400;}
