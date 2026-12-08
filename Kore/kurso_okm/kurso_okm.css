@@ -1,5 +1,5 @@
 @charset 'utf-8';
-html[lang='ja'] body,h2,h3{font-family:'Gentium Plus','IPAex明朝','KoPubWorld Batang Pro',serif;}
+html[lang='ja'] body,h2,h3{font-family:'Gentium Plus','Noto Serif','IPAex明朝','KoPubWorld Batang Pro',serif;}
 h2{font-size:24px;font-weight:700;}
 h3{font-size:24px;font-weight:400;}
 h4{font:24px 'Calibri',Arial,'IPAexゴシック','KoPubWorld Batang Pro',sans-serif;
