@@ -146,65 +146,65 @@ details.config{
 /*語言*/
 /*中日韓*/
 @font-face{/*4,115KB*/
-	font-family:'IPAex明朝';font-display:'swap';
+	font-family:'IPAex明朝';font-display:swap;
 	src:local('IPAex明朝'),
 		url('../tiparoj/CJK/ipaexm.woff2') format('woff2');
 }
 @font-face{/*3,198KB*/
-	font-family:'KoPubWorld Batang Pro';font-display:'swap';
+	font-family:'KoPubWorld Batang Pro';font-display:swap;
 	src:local('KoPubWorld Batang Pro'),
 		url('../tiparoj/CJK/KoPubWorld_Batang_Pro_Medium.woff2') format('woff2');
 }
 /*GCL*/
 @font-face{/*162KB*/
-	font-family:'Noto Serif';font-display:'swap';
+	font-family:'Noto Serif';font-display:swap;
 	src:local('Noto Serif'),
 		url('../tiparoj/GCL/NotoSerif-Regular.woff2') format('woff2');
 	font-style:normal;
 }
 @font-face{/*179KB*/
-	font-family:'Noto Serif';font-display:'swap';
+	font-family:'Noto Serif';font-display:swap;
 	src:local('Noto Serif'),
 		url('../tiparoj/GCL/NotoSerif-Italic.woff2') format('woff2');
 	font-style:italic;
 }
 @font-face{/*28KB*/
-	font-family:'Julia Mono';font-display:'swap';
+	font-family:'Julia Mono';font-display:swap;
 	src:local('Julia Mono'),
 		url('../tiparoj/GCL/JuliaMono-RegularLatin.woff2') format('woff2');
 }
 @font-face{/*271KB*/
-	font-family:'Euler Math';font-display:'swap';
+	font-family:'Euler Math';font-display:swap;
 	src:local('Euler Math'),
 		url('../tiparoj/GCL/Euler-Math.woff2') format('woff2');
 }
 /*Arab,Aran*/
 @font-face{/*177KB*/
-	font-family:'Noto Nastaliq Urdu';font-display:'swap';
+	font-family:'Noto Nastaliq Urdu';font-display:swap;
 	src:local('Noto Nastaliq Urdu'),
 		url('../tiparoj/Arab/NotoNastaliqUrdu-Regular.woff2') format('woff2');
 }
 @font-face{/*73KB*/
-	font-family:'Noto Naskh Arabic';font-display:'swap';
+	font-family:'Noto Naskh Arabic';font-display:swap;
 	src:local('Noto Naskh Arabic'),
 		url('../tiparoj/Arab/NotoNaskhArabic-Regular.woff2') format('woff2');
 }
 /*Shaw*/
 @font-face{/*135KB*/
-	font-family:'Doolittle Garamond';font-display:'swap';
+	font-family:'Doolittle Garamond';font-display:swap;
 	src:local('Doolittle Garamond'),
 		url('../tiparoj/DoolittleGaramond-Italic.woff2') format('woff2');
 }
 /*Tang*/
 @font-face{/*2.69MB*/
-	font-family:'Tangut Yinchuan';font-display:'swap';
+	font-family:'Tangut Yinchuan';font-display:swap;
 	src:local('Tangut Yinchuan'),
 		url('../tiparoj/TangutYinchuan.woff2') format('woff2'),
 		url('../tiparoj/TangutYinchuan.ttf') format('truetype');/*9.29MB*/
 }
 /*Yiii*/
 @font-face{/*135KB*/
-	font-family:'Noto Sans Yi';font-display:'swap';
+	font-family:'Noto Sans Yi';font-display:swap;
 	src:local('Noto Sans Yi'),
 		url('../tiparoj/NotoSansYi-Regular.woff2') format('woff2');
 }
