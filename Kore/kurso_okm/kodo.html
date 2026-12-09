@@ -18,19 +18,28 @@
 	</nav>
 	<nav id='toc' class='toc'>
 		<ol>
-			<li><a class='tocLego' href='#kodo'><span class='Latn'>1. </span>文字コードのお話</a>
-				<ol>
-				<li><a class='tocLego' href='#Unic'>1.1. Unicode におけるハングル</a></li>
-				<li><a class='tocLego' href='#cgkk'>1.2. 첫가끝 コード</a></li>
-				<li><a class='tocLego' href='#hanyang'>1.3. 漢陽 PUA コード</a></li>
-				<li><a class='tocLego' href='#postulo'>1.4. 結局正しい表示を得るには何が必要か？</a></li>
+			<li><a class='tocLego' href='#kodo'><span class='Latn'>1 </span>文字コードのお話</a>
+			<ol>
+				<li><a class='tocLego' href='#Unic'><span class='Latn'>1.1 </span>Unicode におけるハングル</a></li>
+				<li><a class='tocLego' href='#cgkk'><span class='Latn'>1.2 </span>첫가끝 コード</a></li>
+				<li><a class='tocLego' href='#hanyang'><span class='Latn'>1.3 </span>漢陽 PUA コード</a></li>
+				<li><a class='tocLego' href='#postulo'><span class='Latn'>1.4 </span>結局正しい表示を得るには何が必要か？</a></li>
 				</ol>
 			</li>
-			<li><a class='tocLego' href='#konstrui'>2. 環境構築</a>
+			<li><a class='tocLego' href='#PK'><span class='Latn'>2 </span>環境構築：PC の場合</a>
 				<ol>
-				<li><a class='tocLego' href='#tiparo'>2.1. フォントのインストール</a></li>
-				<li><a class='tocLego' href='#retumilo'>2.2. ブラウザの設定</a></li>
-				<li><a class='tocLego' href='#enigmetodo'>2.3. 入力方法</a></li>
+				<li><a class='tocLego' href='#PK-tiparo'><span class='Latn'>2.1 </span>フォントのインストール</a></li>
+				<li><a class='tocLego' href='#PK-retumilo'><span class='Latn'>2.2 </span>ブラウザの設定</a></li>
+				<li><a class='tocLego' href='#PK-enigmetodo'><span class='Latn'>2.3 </span>入力方法</a></li>
+				</ol>
+			</li>
+			<li><a class='tocLego' href='#and'><span class='Latn'>3 </span>環境構築：Android の場合</a>
+				<ol>
+				<li><a class='tocLego' href='#and-retumilo'><span class='Latn'>3.1 </span>ブラウザの設定</a></li>
+				<li><a class='tocLego' href='#and-enigmetodo'><span class='Latn'>3.2 </span>入力方法</a></li>
+				</ol>
+			</li>
+			<li><a class='tocLego' href='#ip'><span class='Latn'>4 </span>環境構築：iPhone, iPad の場合</a></li>
 		</ol>
 	</nav>
 </header>
@@ -72,8 +81,8 @@
 <p>　もしくは、（このサイトの樣に）ウェブサイトの側で web フォントを使ってゐれば表示の問題は始めから起きないはずですが、これは閲覽者の側ではどうにもできません。
 </p>
 
-<h2 id='konstrui'>環境構築</h2>
-<h3 id='tiparo'>フォントのインストール</h3>
+<h2 id='PK'>環境構築：PC の場合</h2>
+<h3 id='PK-tiparo'>フォントのインストール</h3>
 <p>　何はともあれフォントを入れませう。古ハングルをサポートしてゐるフォントの例として、以下が舉げられます。
 </p>
 <ul>
@@ -82,39 +91,55 @@
 	<li><a class='x' target='_new' href='https://fonts.google.com/noto/specimen/Noto+Serif+KR?preview.script=Kore&preview.lang=ko_Kore'>Noto Serif Korean</a></li>
 	<li>Malgun Gothic</li>
 </ul>
-<p>　なほ iPhone, iPad ではユーザーが自分でフォントを入れることを認めてゐない癖に古ハングルのサポートはしてゐない樣です。 <s>Apple のかういふ所が嫌ひ。値段なりの品質を提供せよ。</s> 諦めてそれ以外の OS を使ってください。
-</p>
 
-<h3 id='retumilo'>ブラウザの設定</h3>
+<h3 id='PK-retumilo'>ブラウザの設定</h3>
 <p>　フォントを設定するには、ブラウザ自體の設定を變へる方法と、擴張機能を入れる方法があります。
 </p>
 <p>　ブラウザ自體で設定する方法はブラウザごとに違ふので各自調ベてください。Google Chrome (v. 156) であれば「設定 &gt; デザイン &gt; フォントをカスタマイズ」とかです。
 </p>
-<p>　ブラウザの設定を變へると中期朝鮮語に關係ない他のサイトでも表示が變はってしまふので、それは困るといふ方も居るでせう。さういふときに使へるのが擴張機能 <a class='x' target='_new' href='https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=ext_sidebar'>Stylus</a> です。
+<p>　ブラウザの設定を變へると中期朝鮮語に關係ない他のサイトでも表示が變はってしまふので、それは困るといふ方も居るでせう。さういふときに使へるのが擴張機能 <a class='x' target='_new' href='https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?utm_source=ext_sidebar'>Stylus</a> です。
 </p>
-<p>　きちんと使ひこなすには CSS の知識が必要ですが、呪術的なレベルで何とかする方法を以下に書いておきます。（PC での話。スマートフォン・タブレットでもできさうな氣がしますが確かめてゐません。）
+<p>　きちんと使ひこなすには CSS の知識が必要ですが、呪術的なレベルで何とかする方法を以下に書いておきます。
 </p>
 <ol class='decimal' start='1'>
 	<li>Stylus をブラウザに追加して有效にすると、ブラウザ畫面の右上に青緑の S のアイコンが現れます。</li>
-	<li>フォントを變へたいウェブサイト（例へば <a class='x' target='_new' href='https://ko.wikisource.org/wiki/훈민정음언해'>https://ko.wikisource.org/wiki/훈민정음언해</a> ）を開いてから S のアイコンを押すと、開いてゐる頁の URL が表示されます。</li>
+	<li>フォントを變へたいウェブサイト（例へば <a href='https://ko.wikisource.org/wiki/훈민정음언해' class='x'>https://ko.wikisource.org/wiki/훈민정음언해</a> ）を開いてから S のアイコンを押すと、開いてゐる頁の URL が表示されます。</li>
 	<li>URL のドメインより下の部分を押すと、その頁でだけスタイルを書き換へる為の設定畫面が開きます。ドメインに屬する全ての頁のスタイルを一律で書き換へたければ、代はりにドメインの部分を押します（例へば ko. の所を押せば ko.wikisource.org の頁全てに適用され、en.wikisource.org など他の下位ドメインには影響しない設定が書けます）。</li>
 	<li>
 		<p>コードの記入欄（行番號が ‘1’ と表示されてゐる所）に以下を記入します。</p>
-		<pre><code>*{font-family:'KoPubWorld Batang',serif!important;}</code></pre>
+		<pre>*{font-family:'KoPubWorld Batang',serif!important;}</pre>
 		<p><code>'KoPubWorld Batang'</code> の所には自端末にインストールした古ハングルフォントの名前を入れてください。ゴシックフォントが好きな方は <code>serif</code> の所を <code>sans-serif</code> に書き換へてください。</p>
 	</li>
 	<li>「保存」のボタン（または Ctrl+S）を押してから設定畫面を閉ぢます。ウェブサイトの表示が變はってゐるはずです。</li>
 </ol>
 
-<h3 id='enigmetodo'>入力方法</h3>
+<h3 id='PK-enigmetodo'>入力方法</h3>
 <p>　当サイトで<a href='../kl.html'>中期朝鮮語假想キーボード</a>を提供してゐます。（偶にバグがあります。氣附き次第直してゐます。）
-</p>
-<p>　バグで入力できない音節があったら、緊急用として<a class='x' target='_new' href='https://tagengo-gakushuu.study-tips.info/app/web-form/korean/unicode_all_with_ancient_hangul/hangul_unicode_editor_with_buttons_few_chars.html'>ルワンダ語たんによる入力フォーム</a>をどうぞ。
 </p>
 <p>　Windows 11 は Microsoft Old Hangul といふ IME を提供してゐます。（他 OS については分かりません。すみません。）設定の「時刻と言語 &gt; 言語と地域」で韓國語を追加し、韓國語のバーが表示されたら右のメニュー印を押して「言語のオプション」を開きます。右下の方にある「キーボードの追加」を押して「Microsoft Old Hangul」を選ベば完了です。
 </p>
 <p>　ただ動きが重いとかで評判はいまいちの樣です。そして傍點が打てない（はず。打つ方法があったら教へてください）。
 </p>
+
+<h2 id='and'>環境構築：Android の場合</h2>
+<h3 id='and-retumilo'>ブラウザの設定</h3>
+<p>　主要ブラウザの攜帶版ではフォント設定をいぢれず、擴張機能も追加できません。ただ Noto 系列のフォントが最初から入ってゐるので中期朝鮮語の表示の問題にぶつかることは然程ないかと思はれます。別のフォントに表示を變へたいといふ方は、あおと（2026）<a href='https://note.com/aoto_sumaho/n/n8dd5ee1702c4' class='x'>「Android でフォント變更機能が使へるブラウザ3選！【無料で使へる】」</a>を參考にそのフォント專用のブラウザを入れると良いでせう。
+</p>
+
+<h3 id='and-enigmetodo'>入力方法</h3>
+<p>　入力については Android 環境が一番惠まれてゐるかもしれません。然るべきアプリのいづれかをインストールして有效にするだけで古ハングルが自由に打てる樣になります。
+</p>
+<ul>
+	<li><a class='x' target='_new' href='https://play.google.com/store/apps/details?id=org.chocassye.noule'>눌러 입력기</a>：ハングル（古ハングルを含む、漢字變換あり）・漢字（倉頡）・ラテン文字（長押しで國際音聲記號）・滿洲文字を一つの鍵盤で打てるアプリです。なんでその取り合はせにしようと思ったのか。ともあれ入れておいて損は無い。</li>
+	<li><a class='x' target='_new' href='https://play.google.com/store/apps/details?id=ee.oyatl.ime.fusion.free'>FusionIME</a>：羅中日韓越の樣々な入力方式を一括導入できるアプリです。古ハングルをサポートしてゐるのは勿論、中期朝鮮語音からの漢字變換までできます。他にも粵拼 → 漢字とか TELEX → 𡨸喃とか色々と多機能です。いろは順の日本語キーボードを使ったことはありますか？</li>
+</ul>
+
+<h2 id='ip'>環境構築：iPhone, iPad の場合</h2>
+<p>　iPhone, iPad ではユーザーが自分でフォントを入れることを認めてゐない癖に古ハングルの表示サポートはしてゐない樣です。 <s>Apple のかういふ所が嫌ひ。値段なりの品質を提供せよ。</s>
+</p>
+<p>　一應 <a class='x' target='_new' href='https://apps.apple.com/fr/app/타닥-한글-키보드/id6775452099'>타닥 한글 키보드</a> といふアプリがあり、一々一手間は掛かりますがここに貼り付けたり逆にここからコピーペーストしたりすることで古ハングルを讀み書きすることが可能ではあります。
+</p>
+
 </main>
 <a class='allasupro' href='#'>
 	<img src='../../css/chevron-up.svg'>
